@@ -12,7 +12,7 @@
 - Bump @vue/compiler-dom from 3.5.41 to 3.5.46 #712 #740 #770 #784 #799
 - Bump @vue/compiler-sfc from 3.5.31 to 3.5.45 #693 #715 #755 #791
 - Bump @vue/server-renderer from 3.5.33 to 3.5.46 #674 #692 #721 #733 #768 #785 #798
-- Bump @vue/test-utils from 2.4.6 to 2.5.1 #684 #734
+- Bump @vue/test-utils from 2.4.6 to 2.6.0 #684 #734 #797
 - Bump actions/setup-node from 6 to 7 #669
 - Bump axios from 1.16.0 to 1.20.0 #670 #744
 - Bump brace-expansion from 1.1.11 to 1.1.21 #671 #743
@@ -20,7 +20,7 @@
 - Bump concurrently from 9.2.1 to 10.0.6 #696 #757
 - Bump cypress from 15.18.1 to 16.3.0 #691 #701 #723 #738 #769 #795
 - Bump eslint from 10.0.2 to 10.15.0 #664 #685 #729 #747 #764 #779 #789
-- Bump eslint-plugin-cypress from 6.3.1 to 7.0.3 #663 #675 #728 #787
+- Bump eslint-plugin-cypress from 6.3.1 to 7.1.0 #663 #675 #728 #787 #796
 - Bump eslint-plugin-vue from 10.7.0 to 10.12.1 #713 #750 #781 #790
 - Bump follow-redirects from 1.16.0 to 1.16.2 #760 #773
 - Bump glob from 10.3.10 to 10.5.0 #680
