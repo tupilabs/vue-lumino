@@ -10,7 +10,7 @@ An example project showing one way to integrate Vue.js and
 ![](docs/demo.gif)
 
 Lumino *“is a library for building interactive web applications”*. It is used by JupyterLab to create the
-top menu bar, widgets with close/maximize buttons, and other components that allow users to create
+top menu bar, widgets with close/maximise buttons, and other components that allow users to create
 web applications.
 
 Based on work done for [Cylc UI](https://github.com/cylc/cylc-ui).
@@ -28,7 +28,7 @@ yarn add @tupilabs/vue-lumino
 ## Usage
 
 You will have to import the `Lumino` component, and its stylesheet (or have a look at
-it and choose how to better customize it).
+it and choose how to better customise it).
 
 `vue-lumino` will install JupyterLab Lumino for you, if that's not in your dependency
 tree already. But you will still need to import the Lumino stylesheet as well in your
@@ -165,4 +165,14 @@ $ yarn run test:e2e        # run e2e tests
 
 ## License
 
-Licensed under the Apache License. See LICENSE file for more.
+Licensed under the Apache License. See [LICENSE](./LICENSE) file for more.
+
+## Sponsors
+
+<p align="center">
+    <a href="https://tupilabs.github.io/">
+        <img src="./docs/logos/tupilabs.png" alt="TupiLabs" width="50%" />
+    </a>
+</p>
+
+For commercial support, please contact us via [@tupilabs](https://bsky.app/profile/tupilabs.com).
