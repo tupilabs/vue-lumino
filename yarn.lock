@@ -867,8 +867,8 @@ __metadata:
   linkType: hard
 
 "@lumino/widgets@npm:^2.10.0, @lumino/widgets@npm:^2.3.2":
-  version: 2.10.0
-  resolution: "@lumino/widgets@npm:2.10.0"
+  version: 2.11.0
+  resolution: "@lumino/widgets@npm:2.11.0"
   dependencies:
     "@lumino/algorithm": "npm:^2.0.5"
     "@lumino/commands": "npm:^2.3.4"
@@ -881,7 +881,7 @@ __metadata:
     "@lumino/properties": "npm:^2.0.5"
     "@lumino/signaling": "npm:^2.1.6"
     "@lumino/virtualdom": "npm:^2.0.5"
-  checksum: 54d778ade58d6120ca22ac231840b621ae642e60a98c72873ed58a90c2ac702754e7095cb9b2620a225ad0cb6f74306f6da41aacc2f472955805197fbf9fd417
+  checksum: 4aedb674afd349a33fb1b4bfe52f07ddd3e3e7b020d1ae1ad7a1d867b67d8ad4da9402a963c5c795a807fc79222ecc42e24e94f5221dd83c0a956a356a64ccd7
   languageName: node
   linkType: hard
 
