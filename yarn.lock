@@ -866,26 +866,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lumino/widgets@npm:^2.10.0, @lumino/widgets@npm:^2.3.2":
-  version: 2.11.0
-  resolution: "@lumino/widgets@npm:2.11.0"
-  dependencies:
-    "@lumino/algorithm": "npm:^2.0.5"
-    "@lumino/commands": "npm:^2.3.4"
-    "@lumino/coreutils": "npm:^2.2.3"
-    "@lumino/disposable": "npm:^2.1.6"
-    "@lumino/domutils": "npm:^2.0.5"
-    "@lumino/dragdrop": "npm:^2.1.9"
-    "@lumino/keyboard": "npm:^2.0.5"
-    "@lumino/messaging": "npm:^2.0.5"
-    "@lumino/properties": "npm:^2.0.5"
-    "@lumino/signaling": "npm:^2.1.6"
-    "@lumino/virtualdom": "npm:^2.0.5"
-  checksum: 4aedb674afd349a33fb1b4bfe52f07ddd3e3e7b020d1ae1ad7a1d867b67d8ad4da9402a963c5c795a807fc79222ecc42e24e94f5221dd83c0a956a356a64ccd7
-  languageName: node
-  linkType: hard
-
-"@lumino/widgets@npm:^2.11.0":
+"@lumino/widgets@npm:^2.10.0, @lumino/widgets@npm:^2.11.0, @lumino/widgets@npm:^2.3.2":
   version: 2.11.0
   resolution: "@lumino/widgets@npm:2.11.0"
   dependencies:
@@ -3864,8 +3845,8 @@ __metadata:
   linkType: hard
 
 "eslint-plugin-vue@npm:^10.0.0":
-  version: 10.12.1
-  resolution: "eslint-plugin-vue@npm:10.12.1"
+  version: 10.13.0
+  resolution: "eslint-plugin-vue@npm:10.13.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.9.1"
     natural-compare: "npm:^1.4.0"
@@ -3874,16 +3855,16 @@ __metadata:
     semver: "npm:^7.8.5"
     xml-name-validator: "npm:^5.0.0"
   peerDependencies:
-    "@stylistic/eslint-plugin": ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0
+    "@stylistic/eslint-plugin": ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0
     "@typescript-eslint/parser": ^7.0.0 || ^8.0.0
     eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-    vue-eslint-parser: ^10.3.0
+    vue-eslint-parser: ^10.4.2
   peerDependenciesMeta:
     "@stylistic/eslint-plugin":
       optional: true
     "@typescript-eslint/parser":
       optional: true
-  checksum: 3de524098d1d79f8d2aa64966d00e070a4576e60269b228c201e2178201b90ca6ab7cfe724c862dfcdc5829438e4823578d1f672403b4bc12b9655632a9950cb
+  checksum: e4ead18ac301fe9804baf7163c7315fab10655e169f703508327a9b4271bcc6ba3edd03b60dbb8abc87fef483476224794dcbe14fa750a2e15863d755d56211f
   languageName: node
   linkType: hard
 
