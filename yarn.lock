@@ -866,26 +866,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lumino/widgets@npm:^2.10.0, @lumino/widgets@npm:^2.3.2":
-  version: 2.11.0
-  resolution: "@lumino/widgets@npm:2.11.0"
-  dependencies:
-    "@lumino/algorithm": "npm:^2.0.5"
-    "@lumino/commands": "npm:^2.3.4"
-    "@lumino/coreutils": "npm:^2.2.3"
-    "@lumino/disposable": "npm:^2.1.6"
-    "@lumino/domutils": "npm:^2.0.5"
-    "@lumino/dragdrop": "npm:^2.1.9"
-    "@lumino/keyboard": "npm:^2.0.5"
-    "@lumino/messaging": "npm:^2.0.5"
-    "@lumino/properties": "npm:^2.0.5"
-    "@lumino/signaling": "npm:^2.1.6"
-    "@lumino/virtualdom": "npm:^2.0.5"
-  checksum: 4aedb674afd349a33fb1b4bfe52f07ddd3e3e7b020d1ae1ad7a1d867b67d8ad4da9402a963c5c795a807fc79222ecc42e24e94f5221dd83c0a956a356a64ccd7
-  languageName: node
-  linkType: hard
-
-"@lumino/widgets@npm:^2.11.0":
+"@lumino/widgets@npm:^2.10.0, @lumino/widgets@npm:^2.11.0, @lumino/widgets@npm:^2.3.2":
   version: 2.11.0
   resolution: "@lumino/widgets@npm:2.11.0"
   dependencies:
@@ -1326,10 +1307,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rolldown/pluginutils@npm:^1.0.0, @rolldown/pluginutils@npm:^1.0.1":
+"@rolldown/pluginutils@npm:^1.0.0":
   version: 1.0.1
   resolution: "@rolldown/pluginutils@npm:1.0.1"
   checksum: 99d9b06d90196823e4d8c841f258db7a16e5dbba5824a2962b05d907b79f1ba929d56f22dd744fd530936e568c865ee56a719dc31e57e13bc0a8eb4764a8d8dd
+  languageName: node
+  linkType: hard
+
+"@rolldown/pluginutils@npm:^1.1.2":
+  version: 1.1.2
+  resolution: "@rolldown/pluginutils@npm:1.1.2"
+  checksum: e8efec560238e1e2aa6ac784a81dd6c2c1aae195c9eac1f8f4c1df43a6426d10c4c8c537fed9c5d0a1867b57c3258b7e0bdaff3a426f7d9dc995310b6f22fffe
   languageName: node
   linkType: hard
 
@@ -1687,14 +1675,14 @@ __metadata:
   linkType: hard
 
 "@vitejs/plugin-vue@npm:^6.0.0":
-  version: 6.0.10
-  resolution: "@vitejs/plugin-vue@npm:6.0.10"
+  version: 6.1.2
+  resolution: "@vitejs/plugin-vue@npm:6.1.2"
   dependencies:
-    "@rolldown/pluginutils": "npm:^1.0.1"
+    "@rolldown/pluginutils": "npm:^1.1.2"
   peerDependencies:
     vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-    vue: ^3.2.25 || ^3.6.0-rc.10
-  checksum: 19d004cd1ac1d82a99610f3391be68e6b8f6edecd93c552eb2143238f7b896653cfc72d7965b807fd5d36b9f41cd00ada6cb96c8490b55a12d941f65a3891476
+    vue: ^3.2.25 || ^3.6.0-rc.15
+  checksum: 3b521b8022f7213552c7a8890904cbad28ff2394172070b6b75027dc79b547fb2f29ca84dcba1fff50555796c80b27b54264dde94c524a70f414ef122d3eb9fd
   languageName: node
   linkType: hard
 
