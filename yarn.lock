@@ -788,12 +788,12 @@ __metadata:
   linkType: hard
 
 "@lumino/default-theme@npm:^2.1.4":
-  version: 2.1.17
-  resolution: "@lumino/default-theme@npm:2.1.17"
+  version: 2.1.18
+  resolution: "@lumino/default-theme@npm:2.1.18"
   dependencies:
     "@lumino/dragdrop": "npm:^2.1.9"
-    "@lumino/widgets": "npm:^2.10.0"
-  checksum: 80e869e3689fe4f089b69e97d35cb19f72eff556c3e77ed935b2f34da524f55cf6e5bd3db32d4cf2984eac8a0870bbdc79b82352d208c0f5f6e5aa098f3a7f30
+    "@lumino/widgets": "npm:^2.11.0"
+  checksum: 055c17d89a19cbf31beda6491736e2b126e5d3078384eb571592c13bcbe482eebd492e207da7085130746be140916ba6ee41e60e0af80684ac1f3db9ddd211b6
   languageName: node
   linkType: hard
 
@@ -866,7 +866,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lumino/widgets@npm:^2.10.0, @lumino/widgets@npm:^2.11.0, @lumino/widgets@npm:^2.3.2":
+"@lumino/widgets@npm:^2.11.0, @lumino/widgets@npm:^2.3.2":
   version: 2.11.0
   resolution: "@lumino/widgets@npm:2.11.0"
   dependencies:
