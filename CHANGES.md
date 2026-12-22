@@ -26,6 +26,7 @@
 - Bump follow-redirects from 1.16.0 to 1.16.2 #760 #773
 - Bump glob from 10.3.10 to 10.5.0 #680
 - Bump happy-dom from 20.10.3 to 21.0.4 #665 #703 #725 #763 #767
+- Bump http-cache-semantics from 4.1.1 to 4.3.0 #819
 - Bump immutable from 5.1.5 to 5.1.9 #673
 - Bump joi from 18.2.3 to 18.2.8 #718
 - Bump js-yaml from 3.14.1 to 3.15.2 #672 #689 #719
