@@ -14,7 +14,7 @@
 - Bump @vue/server-renderer from 3.5.33 to 3.5.46 #674 #692 #721 #733 #768 #785 #798
 - Bump @vue/test-utils from 2.4.6 to 2.6.0 #684 #734 #797
 - Bump actions/setup-node from 6 to 7 #669
-- Bump axios from 1.16.0 to 1.20.0 #670 #744
+- Bump axios from 1.16.0 to 1.23.0 #670 #744 #820
 - Bump brace-expansion from 1.1.11 to 1.1.21 #671 #743
 - Bump browserslist from 4.28.2 to 4.28.8 #709
 - Bump concurrently from 9.2.1 to 10.1.0 #696 #757 #810
