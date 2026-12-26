@@ -293,8 +293,8 @@ __metadata:
   linkType: hard
 
 "@cypress/vue@npm:^7.0.0":
-  version: 7.0.1
-  resolution: "@cypress/vue@npm:7.0.1"
+  version: 7.0.2
+  resolution: "@cypress/vue@npm:7.0.2"
   peerDependencies:
     "@cypress/webpack-dev-server": "*"
     cypress: ">=7.0.0"
@@ -302,7 +302,7 @@ __metadata:
   peerDependenciesMeta:
     "@cypress/webpack-dev-server":
       optional: true
-  checksum: 2fd1a4c0c059c9b5c62c82437dcf09ac45c9583040572b41e0d3475f08d102506e15af4cbf991d39aee787fdecd58d5d5e53ed5b5869a93af7d530cee896edac
+  checksum: 8801d31ff589522963d4b0dae4a150cb134a2fab0a912c38d0ca4c85d7d7bce270484b450b037131292f4fe8964e5c8bcf4723ca291e543ddd0b3e8a5644f817
   languageName: node
   linkType: hard
 
