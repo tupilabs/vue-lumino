@@ -2,16 +2,16 @@
 ## 1.2.6 (20??-??-??)
 
 - Bump @cypress/code-coverage from 4.0.3 to 4.1.2 #777
-- Bump @cypress/vue from 6.0.2 to 7.0.1 #714 #749
+- Bump @cypress/vue from 6.0.2 to 7.0.2 #714 #749 #822
 - Bump @humanfs/node from 0.16.6 to 0.16.8 #708
 - Bump @lumino/datagrid from 2.5.6 to 2.6.0 #722 #758 #807
 - Bump @lumino/default-theme from 2.1.14 to 2.1.18 #686 #756 #817
 - Bump @lumino/widgets from 2.7.5 to 2.11.0 #662 #771 #809
 - Bump @vitejs/plugin-vue from 6.0.7 to 6.1.1 #702 #742 #772 #814
 - Bump @vitest/coverage-v8 from 4.0.18 to 5.1.2 #695 #739 #762 #783 #804
-- Bump @vue/compiler-dom from 3.5.41 to 3.5.46 #712 #740 #770 #784 #799
+- Bump @vue/compiler-dom from 3.5.41 to 3.5.48 #712 #740 #770 #784 #799 #825
 - Bump @vue/compiler-sfc from 3.5.31 to 3.5.47 #693 #715 #755 #791 #815
-- Bump @vue/server-renderer from 3.5.33 to 3.5.46 #674 #692 #721 #733 #768 #785 #798
+- Bump @vue/server-renderer from 3.5.33 to 3.5.48 #674 #692 #721 #733 #768 #785 #798 #823
 - Bump @vue/test-utils from 2.4.6 to 2.6.0 #684 #734 #797
 - Bump actions/setup-node from 6 to 7 #669
 - Bump axios from 1.16.0 to 1.23.0 #670 #744 #820
@@ -34,13 +34,13 @@
 - Bump postcss from 8.5.12 to 8.5.23 #679
 - Bump postcss-selector-parser from 7.1.0 to 7.1.5 #707
 - Bump qs from 6.15.3 to 6.17.1 #774
-- Bump sass from 1.99.0 to 1.108.2 #687 #716 #732 #748 #778 #802
+- Bump sass from 1.99.0 to 2.2.0 #687 #716 #732 #748 #778 #802 #824
 - Bump sinon from 21.0.2 to 22.0.0 #683
 - Bump source-map-js from 1.0.2 to 1.2.2 #751
 - Bump systeminformation from 5.31.6 to 5.33.19 #667 #775
 - Bump vite from 8.1.4 to 8.3.6 #668 #727 #741 #765 #786
 - Bump vitest from 4.1.4 to 5.1.2 #694 #730 #736 #754 #792 #803
-- Bump vue from 3.5.27 to 3.5.47 #666 #678 #704 #735 #780 #811
+- Bump vue from 3.5.27 to 3.5.48 #666 #678 #704 #735 #780 #811 #821
 - Bump vue-eslint-parser from 10.2.0 to 10.5.1 #705 #793 #808
 - Bump wait-on from 9.0.4 to 9.5.1 #682 #746
 - fix: this dependabot configuration does not set a cool down period (thanks @anupamme) #681
