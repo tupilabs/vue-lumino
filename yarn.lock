@@ -1406,7 +1406,7 @@ __metadata:
     eslint-plugin-standard: "npm:^5.0.0"
     eslint-plugin-vue: "npm:^10.0.0"
     happy-dom: "npm:^21.0.3"
-    sass: "npm:^1.69.4"
+    sass: "npm:^2.2.0"
     sinon: "npm:^22.0.0"
     vite: "npm:^8.1.4"
     vitest: "npm:^5.0.0"
@@ -7376,9 +7376,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:^1.69.4":
-  version: 1.108.2
-  resolution: "sass@npm:1.108.2"
+"sass@npm:^2.2.0":
+  version: 2.2.0
+  resolution: "sass@npm:2.2.0"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -7389,7 +7389,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 957bc1d19bf06e2f5d9e6df3a6dc287aedc6b24ce5f343eaaba14a56c0fbe6c4fbfb536040a2e6b02076ccf0fc629c9c9947115157318c343ea416ad938012de
+  checksum: 9dadb5584bf253da46ef358ead1ca9bdf7504dc01bb84d310c1091796a126908a44bf6e13a4fb0dc35a9cd520b786d30371a5b58c0a61ca4b53ef76a3bdd8403
   languageName: node
   linkType: hard
 
